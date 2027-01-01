@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<manialink version="3" name="TM2U_CampaignMenu">
+  <stylesheet>
+    <style id="LabelWelcome" pos="-128 49" size="40 5" style="TextRankingsBig"/>
+    <style id="LabelActivity" pos="-128 43" size="44 5" style="TextSubTitle1"/>
+    <style id="Zamocek" pos="-66 44" size="40 32" z-index="-10" style="BgsChallengeMedals" substyle="BgPlayed"/>
+    <style id="Zamocek0" pos="-46 39" size="15 14" z-index="3" halign="center" scriptevents="1"/>
+    <style id="M_Name1 M_Name2 M_Name3 M_Name4 M_Name5 M_Name6 M_Name7 M_Name8 M_Name9 M_Name10 M_Name11 M_Name12 M_Name13 M_Name14 M_Name15"
+           pos="-46 15.5" size="36 6" z-index="10" halign="center" valign="center2"
+           textsize="1.6" textcolor="333333FF" style="TrackerTextBig"/>
+    <style id="M_SP1 M_SP2 M_SP3 M_SP4 M_SP5 M_SP6 M_SP7 M_SP8 M_SP9 M_SP10 M_SP11 M_SP12 M_SP13 M_SP14 M_SP15"
+           z-index="10" valign="center2" textsize="2.8" style="TextRaceMessage"/>
+    <style id="M_Icon1 M_Icon2 M_Icon3 M_Icon4 M_Icon5 M_Icon6 M_Icon7 M_Icon8 M_Icon9 M_Icon10 M_Icon11 M_Icon12 M_Icon13 M_Icon14 M_Icon15"
+           size="37 25" keepratio="Clip" hidden="1"/>
+    <style id="M_Medal1 M_Medal2 M_Medal3 M_Medal4 M_Medal5 M_Medal6 M_Medal7 M_Medal8 M_Medal9 M_Medal10 M_Medal11 M_Medal12 M_Medal13 M_Medal14 M_Medal15"
+           pos="-38.6 24.3" size="40 10" z-index="25"/>
+    <style id="P1 P2 P3 P4 P5 P6 P7 P8 P9 P10"
+           pos="69 75" size="70 4" z-index="5" valign="center"
+           textsize="2.0" textcolor="FFFFFFFF" style="TextChallengeNameSmall"/>
+  </stylesheet>
+
+  <frame id="MainPanel" z-index="-4">
+    <quad pos="-161 91.8" size="70 183" z-index="-4" style="Bgs1" substyle="BgCardList"/>
+    <label id="LabelWelcome" pos="-154 86" size="34 8" text="Play Solo" translate="1"/>
+    <label id="LabelActivity" pos="-156 78" size="60 10" text="Choose a difficulty" translate="1"/>
+    <label id="CampText2" pos="159 -90" size="61 10" halign="right" valign="bottom" text="None" textsize="3" style="TextValueSmallSm" translate="1" hidden="1"/>
+  </frame>
+
+  <frame id="nocol" z-index="20" hidden="1">
+    <label pos="40 32" size="220 22" z-index="11" halign="center" valign="center" text="Choose a difficulty" translate="1" style="TextSubTitle1" textsize="6" textcolor="FFFFFFFF" textemboss="1"/>
+    <quad pos="40 -2" size="55 77" z-index="11" halign="center" valign="center" bgcolor="FFFA" style="Icons128x128_Blink" substyle="BackFocusable"/>
+    <quad pos="39.9 94.7" size="263 189" z-index="10" halign="center" scriptevents="1" style="Bgs1InRace" substyle="BgGradRight"/>
+  </frame>
+
+  <frame id="MedalsTotal" z-index="-2">
+    <quad pos="40 82" size="190 31" z-index="-2" halign="center" style="Bgs1" substyle="BgHealthBar"/>
+    <label id="header" pos="41 76" size="189 10" halign="center" valign="center2" text="Select a map" textsize="3" style="TextRankingsBig" translate="1"/>
+    <label id="header" pos="41 67" size="189 10" halign="center" valign="center2" textsize="3" translate="1"/>
+    <quad pos="40 76" size="190 12" halign="center" valign="center" style="Bgs1" substyle="BgTitle3_4"/>
+  </frame>
+
+	<frame id="MedalsMapFallback" pos="40 0" z-index="40" hidden="1">
+	    <quad pos="0 82" size="190 31" z-index="-2" halign="center" style="Bgs1" substyle="BgHealthBar"/>   
+	    <label id="header1" pos="0 78" size="102 5" halign="center" text="Selected map: AAA" textsize="3" style="TextRankingsBig" translate="1"/>
+	    <quad pos="0 76" size="189 12" halign="center" valign="center" style="Bgs1InRace" substyle="BgTitle3_4"/>
+	    <label pos="-92 70" z-index="0" text="By playing this map, you will be redirected to this titlepack:" autonewline="1" size="184 5" textcolor="FFFFFFFF"/>
+	    <label id="RequiredTitlepack" pos="-92 64" z-index="0" text="required titlepack name" halign="left" autonewline="1" size="184 8" textcolor="FFFFFFFF"/>
+  </frame>
+
+  <frame id="FrameMenuButtons" pos="-144 27.5" z-index="30">
+    <quad pos="-14 39" size="15 15" image="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/mapcolors/1.png"/>
+    <quad pos="-14 22" size="15 15" image="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/mapcolors/2.png"/>
+    <quad pos="-14 5" size="15 15" image="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/mapcolors/3.png"/>
+    <quad pos="-14 -12" size="15 15" image="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/mapcolors/4.png"/>
+    <quad pos="-14 -29" size="15 15" image="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/mapcolors/5.png"/>
+
+    <label id="WhiteBTN" pos="3 32" size="59 17" valign="center2" text="White" textsize="3.5" textemboss="1" scriptevents="1" style="TextCardRaceRank" translate="1"/>
+    <label id="GreenBTN" pos="3 15" size="61 17" valign="center2" text="Green" textsize="3.5" textemboss="1" scriptevents="1" style="TextCardRaceRank" translate="1"/>
+    <label id="BlueBTN" pos="3 -2" size="56 17" valign="center2" text="Blue" textsize="3.5" textemboss="1" scriptevents="1" style="TextCardRaceRank" translate="1"/>
+    <label id="RedBTN" pos="3 -19" size="55 17" z-index="5" valign="center2" text="Red" textsize="3.5" textemboss="1" scriptevents="1" style="TextCardRaceRank" translate="1"/>
+    <label id="BlackBTN" pos="3 -36" size="61 16" valign="center2" text="Black" textsize="3.5" textemboss="1" scriptevents="1" style="TextCardRaceRank" translate="1"/>
+
+    <quad id="1BTN" pos="-15 40" size="74 17" style="Bgs1InRace" substyle="BgEmpty" scriptevents="1"/>
+    <quad id="2BTN" pos="-15 23" size="74 17" style="Bgs1InRace" substyle="BgEmpty" scriptevents="1"/>
+    <quad id="3BTN" pos="-15 6" size="74 17" style="Bgs1InRace" substyle="BgEmpty" scriptevents="1"/>
+    <quad id="4BTN" pos="-15 -11" size="74 17" style="Bgs1InRace" substyle="BgEmpty" scriptevents="1"/>
+    <quad id="5BTN" pos="-15 -28" size="74 17" style="Bgs1InRace" substyle="BgEmpty" scriptevents="1"/>
+  </frame>
+
+  <frame id="GG" z-index="20">
+    <quad id="Up" pos="34 -63" size="8 8" halign="center" valign="center" bgcolor="FFFA" scriptevents="1"
+          image="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/menu/up.png"
+          imagefocus="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/menu/up_selected.png" hidden="1"/>
+    <quad id="Down" pos="44 -63" size="8 8" halign="center" valign="center" bgcolor="FFFA" scriptevents="1"
+          image="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/menu/down.png"
+          imagefocus="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/menu/down_selected.png" hidden="1"/>
+
+    <quad id="M_Main1" pos="-66 44" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main2" pos="-23 44" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main3" pos="20 44" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main4" pos="63 44" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main5" pos="106 44" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main6" pos="-66 9" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main7" pos="-23 9" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main8" pos="20 9" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main9" pos="63 9" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main10" pos="106 9" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main11" pos="-66 -26" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main12" pos="-23 -26" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main13" pos="20 -26" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main14" pos="63 -26" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+    <quad id="M_Main15" pos="106 -26" size="40 32" scriptevents="1" style="BgsChallengeMedals" substyle="BgNotPlayed" hidden="1"/>
+  </frame>
+
+  <frame id="IconsFrame" z-index="-8">
+    <quad id="M_Icon1" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon2" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon3" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon4" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon5" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon6" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon7" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon8" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon9" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon10" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon11" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon12" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon13" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon14" size="37 25" keepratio="Clip" hidden="1"/>
+    <quad id="M_Icon15" size="37 25" keepratio="Clip" hidden="1"/>
+  </frame>
+
+  <frame id="Str1" z-index="25">
+    <label id="M_Name1"/><label id="M_Name2"/><label id="M_Name3"/><label id="M_Name4"/><label id="M_Name5"/>
+    <label id="M_Name6"/><label id="M_Name7"/><label id="M_Name8"/><label id="M_Name9"/><label id="M_Name10"/>
+    <label id="M_Name11"/><label id="M_Name12"/><label id="M_Name13"/><label id="M_Name14"/><label id="M_Name15"/>
+  </frame>
+
+  <frame id="MedalsFrame" z-index="22">
+    <label id="M_SP1"/><label id="M_SP2"/><label id="M_SP3"/><label id="M_SP4"/><label id="M_SP5"/>
+    <label id="M_SP6"/><label id="M_SP7"/><label id="M_SP8"/><label id="M_SP9"/><label id="M_SP10"/>
+    <label id="M_SP11"/><label id="M_SP12"/><label id="M_SP13"/><label id="M_SP14"/><label id="M_SP15"/>
+
+    <quad id="M_Medal1"/><quad id="M_Medal2"/><quad id="M_Medal3"/><quad id="M_Medal4"/><quad id="M_Medal5"/>
+    <quad id="M_Medal6"/><quad id="M_Medal7"/><quad id="M_Medal8"/><quad id="M_Medal9"/><quad id="M_Medal10"/>
+    <quad id="M_Medal11"/><quad id="M_Medal12"/><quad id="M_Medal13"/><quad id="M_Medal14"/><quad id="M_Medal15"/>
+  </frame>
+
+  <frame id="BackBTN" z-index="30">
+    <label id="xko" pos="-141 -78" size="46.4 6" z-index="10" text="Back" textsize="3.5" textemboss="1" scriptevents="1" style="TextCardRaceRank" translate="1"/>
+    <quad pos="-157 -72" size="15 15" z-index="10" halign="left" image="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/menu/back.png"/>
+  </frame>
+
+  <script><!--
+    #Include "TextLib" as TextLib
+
+    // TODO: Investigate if ManiaXchange exposes predictable or scrapeable map thumbnail URLs
+    // and replace the empty return value below with verified thumbnail URLs.
+    Text GetManiaXchangeThumbnailUrl(Text _MapName) {
+      return "";
+    }
+
+    Text GetTitlePackForEnvi(Text[] _Envis, Text[] _TitlePacks, Text _Envi) {
+      declare Integer Index = _Envis.keyof(_Envi);
+      if (Index >= 0 && Index < _TitlePacks.count) {
+        return _TitlePacks[Index];
+      }
+      return "TM2U_Island@adamkooo";
+    }
+
+    Text ExtractEnviFromMapName(Text[] _Envis, Text _MapName) {
+      foreach (Envi in _Envis) {
+        if (TextLib::StartsWith( Envi, _MapName)) {
+          return Envi;
+        }
+      }
+      return "Island";
+    }
+
+    Text BuildCampaignLaunchUrl(Text[] _Envis, Text[] _TitlePacks, Text _MapName) {
+      declare Text Envi = ExtractEnviFromMapName(_Envis, _MapName);
+      declare Text TitlePack = GetTitlePackForEnvi(_Envis, _TitlePacks, Envi);
+      return "#campaign=" ^ _MapName ^ "@" ^ TitlePack;
+    }
+
+    Text[] GetMapsForAllEnvisAndColor(Text[] _Envis, Text _Color) {
+      declare Text[] Result;
+
+      foreach (Envi in _Envis) {
+        if (_Color == "A" || _Color == "B" || _Color == "C" || _Color == "D") {
+          for (Idx, 1, 5) {
+            Result.add(Envi ^ _Color ^ TextLib::ToText(Idx));
+          }
+        } else if (_Color == "E") {
+          Result.add(Envi ^ "E");
+        } else {
+          declare Text[] Colors = ["A", "B", "C", "D"];
+          foreach (Color in Colors) {
+            for (Idx, 1, 5) {
+              Result.add(Envi ^ Color ^ TextLib::ToText(Idx));
+            }
+          }
+          Result.add(Envi ^ "E");
+        }
+      }
+      return Result;
+    }
+
+    Void Deselect() {
+      for (Idx, 1, 15) {
+        declare Quad <=> (Page.GetFirstChild("M_Main" ^ Idx) as CMlQuad);
+        Quad.StyleSelected = False;
+        Quad.ModulateColor = <1.0, 1.0, 1.0>;
+      }
+    }
+
+    main() {
+      declare Text[] Envis = ["Stadium", "Island", "Desert", "Bay", "Snow"];
+      declare Text[] TitlePacks = [
+        "TM2UF@adamkooo",
+        "TM2U_Island@adamkooo",
+        "TMOneSpeed@unbitn",
+        "TMOneBay@unbitn",
+        "TMOneAlpine@unbitn"
+      ];
+
+      declare Text ActiveColor = "A";
+      declare Integer PageOffset = 0;
+      declare Text SelectedMap = "";
+
+      declare Text[] OpponentReplays;
+
+      declare UpBtn <=> (Page.GetFirstChild("Up") as CMlQuad);
+      declare DownBtn <=> (Page.GetFirstChild("Down") as CMlQuad);
+      declare MedalsTotal <=> Page.GetFirstChild("MedalsTotal");
+      declare CampText2 <=> (Page.GetFirstChild("CampText2") as CMlLabel);
+
+      declare Text LoadedTitlepackId = "";
+      if (LoadedTitle != Null) {
+        LoadedTitlepackId = LoadedTitle.TitleId;
+      }
+      declare MedalsMapFallback <=> Page.GetFirstChild("MedalsMapFallback");
+      declare FallbackHeader <=> (Page.GetFirstChild("header1") as CMlLabel);
+      declare RequiredTitlepackLabel <=> (Page.GetFirstChild("RequiredTitlepack") as CMlLabel);
+
+      MedalsTotal.Visible = True;
+      MedalsMapFallback.Visible = False;
+
+      sleep(50);
+      EnableMenuNavigation(True, True, Page.GetFirstChild("xko"), 1);
+
+      while (True) {
+        yield;
+
+        declare Text[] VisibleMaps = GetMapsForAllEnvisAndColor(Envis, ActiveColor);
+        CampText2.SetText("All");
+        declare Integer TotalPageMaps = VisibleMaps.count;
+        UpBtn.Visible = (PageOffset > 0);
+        DownBtn.Visible = (TotalPageMaps > (PageOffset + 1) * 15);
+
+        declare Real StepX = 43.0;
+        declare Real StepY = -35.0;
+
+        for (Slot, 1, 15) {
+          declare Integer MapIdx = Slot + (PageOffset * 15) - 1;
+          declare MainQuad <=> (Page.GetFirstChild("M_Main" ^ Slot) as CMlQuad);
+          declare IconQuad <=> (Page.GetFirstChild("M_Icon" ^ Slot) as CMlQuad);
+          declare NameLabel <=> (Page.GetFirstChild("M_Name" ^ Slot) as CMlLabel);
+          declare MedalQuad <=> (Page.GetFirstChild("M_Medal" ^ Slot) as CMlQuad);
+          declare SpLabel <=> (Page.GetFirstChild("M_SP" ^ Slot) as CMlLabel);
+
+          if (MapIdx >= 0 && MapIdx < TotalPageMaps) {
+            declare Text MapName = VisibleMaps[MapIdx];
+            declare Integer ZeroIdx = Slot - 1;
+            declare Real PosX = (ZeroIdx % 5) * StepX;
+            declare Real PosY = (ZeroIdx / 5) * StepY;
+            declare Boolean IsSelected = (SelectedMap == MapName);
+
+            MainQuad.Visible = True;
+            MainQuad.RelativePosition_V3 = <-66.0 + PosX, 44.0 + PosY>;
+            MainQuad.StyleSelected = IsSelected;
+
+            IconQuad.Visible = True;
+            IconQuad.RelativePosition_V3 = <-64.6 + PosX, 43.0 + PosY>;
+            declare Text MxThumb = GetManiaXchangeThumbnailUrl(MapName);
+            if (MxThumb != "") IconQuad.ImageUrl = MxThumb;
+            else IconQuad.ImageUrl = "file://Thumbnails/MapUid/" ^ MapName;
+
+            NameLabel.SetText(MapName);
+            NameLabel.RelativePosition_V3 = <-46.0 + PosX, 15.0 + PosY>;
+
+            MedalQuad.Visible = True;
+            MedalQuad.RelativePosition_V3 = <-66.0 + PosX, 25.0 + PosY>;
+            MedalQuad.ImageUrl = "https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/medals/BlackMedal.dds";
+
+            SpLabel.SetText("");
+            SpLabel.RelativePosition_V3 = <-64.0 + PosX, 20.5 + PosY>;
+          } else {
+            MainQuad.Visible = False;
+            MainQuad.StyleSelected = False;
+            MainQuad.ModulateColor = <1.0, 1.0, 1.0>;
+            IconQuad.Visible = False;
+            NameLabel.SetText("");
+            MedalQuad.Visible = False;
+            SpLabel.SetText("");
+          }
+        }
+
+        foreach (Event in PendingEvents) {
+          if (Event.Type == CMlEvent::Type::MouseOver) {
+            if (Event.ControlId == "Down" && TotalPageMaps > (PageOffset + 1) * 15) {
+              Audio.PlaySoundEvent("https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/audio/MenuSelection.wav", 1.0, 0);
+            }
+            if (Event.ControlId == "Up" && PageOffset > 0) {
+              Audio.PlaySoundEvent("https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/audio/MenuSelection.wav", 1.0, 0);
+            }
+          }
+
+          if (Event.Type == CMlEvent::Type::MouseClick) {
+            declare Text Id = Event.ControlId;
+
+            if (Id == "WhiteBTN" || Id == "1BTN") { ActiveColor = "A"; PageOffset = 0; SelectedMap = ""; Deselect(); MedalsTotal.Visible = True; MedalsMapFallback.Visible = False; }
+            else if (Id == "GreenBTN" || Id == "2BTN") { ActiveColor = "B"; PageOffset = 0; SelectedMap = ""; Deselect(); MedalsTotal.Visible = True; MedalsMapFallback.Visible = False; }
+            else if (Id == "BlueBTN" || Id == "3BTN") { ActiveColor = "C"; PageOffset = 0; SelectedMap = ""; Deselect(); MedalsTotal.Visible = True; MedalsMapFallback.Visible = False; }
+            else if (Id == "RedBTN" || Id == "4BTN") { ActiveColor = "D"; PageOffset = 0; SelectedMap = ""; Deselect(); MedalsTotal.Visible = True; MedalsMapFallback.Visible = False; }
+            else if (Id == "BlackBTN" || Id == "5BTN") { ActiveColor = "E"; PageOffset = 0; SelectedMap = ""; Deselect(); MedalsTotal.Visible = True; MedalsMapFallback.Visible = False; }
+
+            else if (Id == "Up" && PageOffset > 0) {
+              PageOffset -= 1;
+              SelectedMap = "";
+              Deselect();
+              MedalsTotal.Visible = True;
+              MedalsMapFallback.Visible = False;
+              Audio.PlaySoundEvent("https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/audio/MenuValid.wav", 1.0, 0);
+            }
+            else if (Id == "Down" && TotalPageMaps > (PageOffset + 1) * 15) {
+              PageOffset += 1;
+              SelectedMap = "";
+              Deselect();
+              MedalsTotal.Visible = True;
+              MedalsMapFallback.Visible = False;
+              Audio.PlaySoundEvent("https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/audio/MenuValid.wav", 1.0, 0);
+            }
+
+            else if (Id == "xko") {
+              SelectedMap = "";
+              Deselect();
+              SendCustomEvent("BackToMainMenu", [""]);
+            }
+
+            if (TextLib::StartsWith("M_Main", Id)) {
+              declare Integer Slot = TextLib::ToInteger(TextLib::SubString(Id, 6, TextLib::Length(Id) - 6));
+              declare Integer MapIdx = Slot + (PageOffset * 15) - 1;
+              if (MapIdx >= 0 && MapIdx < TotalPageMaps) {
+                declare Text MapName = VisibleMaps[MapIdx];
+
+                if (SelectedMap != MapName) {
+                  SelectedMap = MapName;
+                  Deselect();
+                  OpponentReplays.clear();
+                  MedalsTotal.Visible = False;
+                  declare Text MapEnvi = ExtractEnviFromMapName(Envis, MapName);
+                  declare Text RequiredTitlepack = GetTitlePackForEnvi(Envis, TitlePacks, MapEnvi);
+
+                  MedalsMapFallback.Show();
+                  FallbackHeader.SetText("Selected map: " ^ MapName);
+                  RequiredTitlepackLabel.SetText(RequiredTitlepack);
+                } 
+                else {
+                  Audio.PlaySoundEvent("https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/audio/MenuStartChallenge.wav", 1.0, 0);
+                  declare Text LaunchUrl = BuildCampaignLaunchUrl(Envis, TitlePacks, MapName);
+                  OpenLink(LaunchUrl, CMlScript::LinkType::ManialinkBrowser);
+                  SelectedMap = "";
+                  Deselect();
+                  MedalsTotal.Visible = True;
+                  MedalsMapFallback.Visible = False;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  --></script>
+</manialink>
