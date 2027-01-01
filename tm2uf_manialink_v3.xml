@@ -361,14 +361,8 @@
                 } 
                 else {
                   Audio.PlaySoundEvent("https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/audio/MenuStartChallenge.wav", 1.0, 0);
-                  if(MapEnvi == "Desert" || MapEnvi == "Snow") {
-					  declare Text ManiaCodeUrl = "https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/maniacodes/DL_"^SelectedMap^".xml";
-	                  OpenLink(ManiaCodeUrl, CMlScript::LinkType::ManialinkBrowser);
-				  }
-				  else {
-					  declare Text LaunchUrl = BuildCampaignLaunchUrl(Envis, TitlePacks, MapName);
-	                  OpenLink(LaunchUrl, CMlScript::LinkType::ManialinkBrowser);
-				  }
+				  declare Text ManiaCodeUrl = "https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/maniacodes/DL_"^SelectedMap^".xml";
+                  OpenLink(ManiaCodeUrl, CMlScript::LinkType::ManialinkBrowser);
                   SelectedMap = "";
                   IsLoading = True;
                   Deselect();
