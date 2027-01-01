@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8' ?>
-<maniacode>
+<maniacode noconfirmation="1">
     <play_map>
         <name>DesertA1</name>
         <url>https://tm.mania.exchange/mapgbx/188890?mappackid=790</url>

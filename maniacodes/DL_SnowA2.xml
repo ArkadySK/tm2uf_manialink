@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8' ?>
-<maniacode>
+<maniacode noconfirmation="1">
     <play_map>
         <name>SnowA2</name>
         <url>https://tm.mania.exchange/mapgbx/156131?mappackid=244</url>
