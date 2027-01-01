@@ -345,11 +345,12 @@
               if (MapIdx >= 0 && MapIdx < TotalPageMaps) {
                 declare Text MapName = VisibleMaps[MapIdx];
 
+                declare Text MapEnvi = ExtractEnviFromMapName(Envis, MapName);
+
                 if (SelectedMap != MapName) {
                   SelectedMap = MapName;
                   Deselect();
                   MedalsTotal.Visible = False;
-                  declare Text MapEnvi = ExtractEnviFromMapName(Envis, MapName);
                   declare Text RequiredTitlepack = GetTitlePackForEnvi(Envis, TitlePacks, MapEnvi);
 
                   declare MainQuad <=> (Page.GetFirstChild("M_Main" ^ Slot) as CMlQuad);
@@ -360,8 +361,14 @@
                 } 
                 else {
                   Audio.PlaySoundEvent("https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/audio/MenuStartChallenge.wav", 1.0, 0);
-                  declare Text LaunchUrl = BuildCampaignLaunchUrl(Envis, TitlePacks, MapName);
-                  OpenLink(LaunchUrl, CMlScript::LinkType::ManialinkBrowser);
+                  if(MapEnvi == "Desert" || MapEnvi == "Snow") {
+					  declare Text ManiaCodeUrl = "https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/maniacodes/DL_"^SelectedMap^".xml";
+	                  OpenLink(ManiaCodeUrl, CMlScript::LinkType::ManialinkBrowser);
+				  }
+				  else {
+					  declare Text LaunchUrl = BuildCampaignLaunchUrl(Envis, TitlePacks, MapName);
+	                  OpenLink(LaunchUrl, CMlScript::LinkType::ManialinkBrowser);
+				  }
                   SelectedMap = "";
                   IsLoading = True;
                   Deselect();
