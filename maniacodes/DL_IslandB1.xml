@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8' ?>
 <maniacode>
   <goto>
-    #campaign=IslandB1@TM2U_Island@adamkooo
+    <link>#campaign=IslandB1@TM2U_Island@adamkooo</link>
   </goto>
 </maniacode>
