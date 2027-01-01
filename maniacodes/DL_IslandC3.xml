@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8' ?>
-<maniacode>
+<maniacode noconfirmation="1">
   <goto>
     <link>#campaign=IslandC3@TM2U_Island@adamkooo</link>
   </goto>
