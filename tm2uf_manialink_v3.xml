@@ -137,7 +137,7 @@
   </frame>
 
   <frame id="BackBTN" z-index="30">
-    <label id="xko" pos="-141 -78" size="46.4 6" z-index="10" text="Back" textsize="3.5" textemboss="1" scriptevents="1" style="TextCardRaceRank" translate="1"/>
+    <label id="xko" pos="-141 -78" size="46.4 6" z-index="10" text="Back" textsize="3.5" textemboss="1" scriptevents="1" style="TextCardRaceRank" translate="1" action="quit"/>
     <quad pos="-157 -72" size="15 15" z-index="10" halign="left" image="https://raw.githubusercontent.com/ArkadySK/tm2uf_manialink/refs/heads/main/icons/menu/back.png"/>
   </frame>
 
